@@ -10,7 +10,7 @@ import Footer from './components/Footer'
 
 function App() {
   return (
-    <Router>
+    <Router basename="/spacetour/">
       <ScrollToTop />
       <div className="app">
         <Navbar />
